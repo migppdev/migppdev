@@ -4,6 +4,11 @@ Desarrollo aplicaciones y herramientas para tareas concretas, desde editar docum
 
 ## Proyectos destacados
 
+### [Billeteo](https://github.com/migppdev/billeteo)
+
+App móvil para organizar billetes de transporte en PDF por fecha y abrir el del día desde el calendario. Ya está disponible la [beta para Android](https://github.com/migppdev/billeteo/releases/tag/v1.0.0-beta.1).  
+**React Native · Expo · TypeScript**
+
 ### [PDF Redactor](https://github.com/migppdev/pdf-redactor)
 
 Herramienta web para ocultar información sensible en PDFs y exportar el documento resultante. Procesa los archivos localmente en el navegador.  
