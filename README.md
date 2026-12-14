@@ -11,7 +11,7 @@ App móvil para organizar billetes de transporte en PDF por fecha y abrir el del
 
 ### [Sonora](https://github.com/migppdev/sonora)
 
-Juego web en español e inglés para entrenar el oído y leer partituras. Permite reconocer notas y acordes, repetir escalas en un piano virtual y practicar con un instrumento real mediante el micrófono.  
+Juego web para entrenar el oído y leer partituras. Permite reconocer notas y acordes, repetir escalas en un piano virtual y practicar con un instrumento real mediante el micrófono.  
 **JavaScript · Web Audio API · SVG**
 
 ### [PDF Redactor](https://github.com/migppdev/pdf-redactor)
