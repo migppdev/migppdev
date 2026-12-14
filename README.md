@@ -9,7 +9,7 @@ Desarrollo aplicaciones y herramientas para tareas concretas, desde editar docum
 App móvil para organizar billetes de transporte en PDF por fecha y abrir el del día desde el calendario. Ya está disponible la [beta para Android](https://github.com/migppdev/billeteo/releases/tag/v1.0.0-beta.1).  
 **React Native · Expo · TypeScript**
 
-### Sonora
+### [Sonora](https://github.com/migppdev/sonora)
 
 Juego web en español e inglés para entrenar el oído y leer partituras. Permite reconocer notas y acordes, repetir escalas en un piano virtual y practicar con un instrumento real mediante el micrófono.  
 **JavaScript · Web Audio API · SVG**
