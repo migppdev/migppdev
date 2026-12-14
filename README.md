@@ -1,32 +1,39 @@
-# Miguel García
+# Hola, soy Miguel García 👋
 
-Desarrollo aplicaciones y herramientas para tareas concretas, desde editar documentos en el navegador hasta gestionar datos en una aplicación de escritorio.
+Desarrollo aplicaciones para web, móvil y escritorio. A veces el reto es encontrar el billete de tren justo antes de subir. Otras, reconocer una nota de oído.
 
 ## Proyectos destacados
 
-### [Billeteo](https://github.com/migppdev/billeteo)
+### 🎟️ [Billeteo](https://github.com/migppdev/billeteo)
 
-App móvil para organizar billetes de transporte en PDF por fecha y abrir el del día desde el calendario. Ya está disponible la [beta para Android](https://github.com/migppdev/billeteo/releases/tag/v1.0.0-beta.1).  
-**React Native · Expo · TypeScript**
+Organiza tus billetes de transporte en PDF por fecha y abre el del día desde el calendario. [Prueba la beta para Android](https://github.com/migppdev/billeteo/releases/tag/v1.0.0-beta.1).
 
-### [Sonora](https://github.com/migppdev/sonora)
+`React Native` `Expo` `TypeScript`
 
-Juego web para entrenar el oído y leer partituras. Permite reconocer notas y acordes, repetir escalas en un piano virtual y practicar con un instrumento real mediante el micrófono.  
-**JavaScript · Web Audio API · SVG**
+### 🎹 [Sonora](https://github.com/migppdev/sonora)
 
-### [PDF Redactor](https://github.com/migppdev/pdf-redactor)
+Entrena el oído y practica la lectura de partituras. Puedes reconocer acordes, repetir escalas en un piano virtual o tocar una nota con tu instrumento y comprobarla con el micrófono.
 
-Herramienta web para ocultar información sensible en PDFs y exportar el documento resultante. Procesa los archivos localmente en el navegador.  
-**JavaScript · PDF.js · Canvas**
+`JavaScript` `Web Audio API` `SVG`
 
-### [Resident Data Manager](https://github.com/migppdev/Resident-Data-Manager-CRUD)
+### 📄 [PDF Redactor](https://github.com/migppdev/pdf-redactor)
 
-Aplicación de escritorio para administrar fichas de residentes, buscarlas e importar y exportar datos en Excel.  
-**Python · Tkinter · SQLite**
+Oculta información sensible de un PDF y exporta el resultado. Todo el proceso se hace en tu navegador.
 
-### [Java Design Patterns](https://github.com/migppdev/Java-Design-Patterns)
+`JavaScript` `PDF.js` `Canvas`
 
-Ejercicios prácticos de diseño orientado a objetos, con ejemplos de notificaciones, estrategias de pago y creación de objetos.  
-**Java**
+### 🗂️ [Resident Data Manager](https://github.com/migppdev/Resident-Data-Manager-CRUD)
 
-También puedes explorar el [gestor de tareas web](https://github.com/migppdev/Web-Task-Manager), hecho con HTML, CSS y JavaScript, o ver [todos mis repositorios](https://github.com/migppdev?tab=repositories).
+Aplicación de escritorio para buscar y gestionar fichas de residentes, con importación y exportación de datos en Excel.
+
+`Python` `Tkinter` `SQLite`
+
+### 🧩 [Java Design Patterns](https://github.com/migppdev/Java-Design-Patterns)
+
+Ejemplos prácticos de patrones de diseño aplicados a notificaciones, estrategias de pago y creación de objetos.
+
+`Java`
+
+---
+
+[Gestor de tareas web](https://github.com/migppdev/Web-Task-Manager) · [Ver todos mis repositorios](https://github.com/migppdev?tab=repositories)
