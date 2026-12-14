@@ -1,4 +1,4 @@
-# Hola, soy Miguel García 👋
+# Hola, soy Miguel 👋
 
 Desarrollo aplicaciones para web, móvil y escritorio. A veces el reto es encontrar el billete de tren justo antes de subir. Otras, reconocer una nota de oído.
 
@@ -22,18 +22,5 @@ Oculta información sensible de un PDF y exporta el resultado. Todo el proceso s
 
 `JavaScript` `PDF.js` `Canvas`
 
-### 🗂️ [Resident Data Manager](https://github.com/migppdev/Resident-Data-Manager-CRUD)
 
-Aplicación de escritorio para buscar y gestionar fichas de residentes, con importación y exportación de datos en Excel.
-
-`Python` `Tkinter` `SQLite`
-
-### 🧩 [Java Design Patterns](https://github.com/migppdev/Java-Design-Patterns)
-
-Ejemplos prácticos de patrones de diseño aplicados a notificaciones, estrategias de pago y creación de objetos.
-
-`Java`
-
----
-
-[Gestor de tareas web](https://github.com/migppdev/Web-Task-Manager) · [Ver todos mis repositorios](https://github.com/migppdev?tab=repositories)
+[Ver todos mis repositorios](https://github.com/migppdev?tab=repositories)
