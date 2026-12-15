@@ -6,7 +6,7 @@ Desarrollo aplicaciones para web, móvil y escritorio. A veces el reto es encont
 
 ### 🎟️ [Billeteo](https://github.com/migppdev/billeteo)
 
-Organiza tus billetes de transporte en PDF por fecha y abre el del día desde el calendario. [Prueba la beta para Android](https://github.com/migppdev/billeteo/releases/tag/v1.0.0-beta.1).
+Organiza tus billetes de transporte en PDF por fecha y abre el del día desde el calendario. [Prueba la beta para Android](https://github.com/migppdev/billeteo/releases).
 
 `React Native` `Expo` `TypeScript`
 
