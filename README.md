@@ -16,6 +16,12 @@ Entrena el oído y practica la lectura de partituras. Puedes reconocer acordes, 
 
 `JavaScript` `Web Audio API` `SVG`
 
+### 📊 [SaldoClaro](https://github.com/migppdev/saldoclaro)
+
+Gestiona tus cuentas, consulta tus saldos y controla ingresos, gastos y próximos pagos. Funciona sin conexión y mantiene tus datos en el dispositivo.
+
+`JavaScript` `PDF.js` `Canvas`
+
 ### 📄 [PDF Redactor](https://github.com/migppdev/pdf-redactor)
 
 Oculta información sensible de un PDF y exporta el resultado. Todo el proceso se hace en tu navegador.
